@@ -1,5 +1,10 @@
 # Task 2 practice samples
 
+Update (December 2, 2026): a complete AI-assisted Task 2 implementation is now
+available through `bash task2.sh`. See `Task2_Notes.txt` for behavior and
+integration. The sample below remains as the original learning exercise.
+The description of work to complete below refers to that earlier exercise.
+
 This is an AI-assisted learning starter, not a completed assignment.
 
 Run the small sample with `bash task2_practice.sh`. It calculates 3 squared (9) and checks whether 9 divides 225.
@@ -22,4 +27,4 @@ Run the small sample with `bash task2_practice.sh`. It calculates 3 squared (9) 
 
 ## AI disclosure
 
-ChatGPT/Codex generated the sample and TODO guide. Earlier in the conversation, AI also generated a complete candidate script, validation, tests and a flowchart draft. Those full materials are not uploaded here. The student requested a limited starter and will complete the remaining work personally. Update the personal AI declaration to reflect the final work and review actually performed. Check the instructor's permitted AI scope and use programming constructs taught in class.
+ChatGPT/Codex generated the sample and TODO guide. Earlier in the conversation, AI also generated a complete candidate script, validation, tests and a flowchart draft. At the time of the practice upload, those full materials were not uploaded. A complete AI-assisted implementation was subsequently added on December 2, 2026. The student requested a limited starter and will complete the remaining work personally. Update the personal AI declaration to reflect the final work and review actually performed. Check the instructor's permitted AI scope and use programming constructs taught in class.
