@@ -1,14 +1,41 @@
 #!/usr/bin/env bash
 
-# Set range
-read -p "Enter the start of the range (a): " a
-read -p "Enter the end of the range (b): " b
+# Ask until the user enters a whole number from 0 to 1000000.
+# The answer is stored in the variable "number".
+read_number() {
+    while true; do
+        if ! read -r -p "$1 (0-1000000): " number; then
+            echo
+            echo "Input ended. Task 1 stopped."
+            exit 1
+        fi
 
-# Input is real
-if [ "$a" -gt "$b" ]; then
+        case "$number" in
+            ''|*[!0-9]*|0[0-9]*|????????*)
+                echo "Invalid input. Please enter a whole number from 0 to 1000000."
+                ;;
+            *)
+                if [ "$number" -le 1000000 ]; then
+                    break
+                fi
+                echo "Invalid input. Please enter a whole number from 0 to 1000000."
+                ;;
+        esac
+    done
+}
+
+# Set range
+while true; do
+    read_number "Enter the start of the range (a)"
+    a=$number
+    read_number "Enter the end of the range (b)"
+    b=$number
+
+    if [ "$a" -le "$b" ]; then
+        break
+    fi
     echo "Invalid range: 'a' must be less than or equal to 'b'."
-    exit 1
-fi
+done
 
 echo "Hexagonal numbers in range [$a, $b]:"
 
