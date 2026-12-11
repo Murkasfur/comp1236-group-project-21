@@ -33,7 +33,6 @@
 # Owner: ZhaoMiao Li
 # =====================================================================
 
-# AI-assisted implementation; review and declare use according to course rules.
 # Returns 0 on completion or 1 if input ends. All task variables are local.
 task2_square_numbers() {
     local position quantity x maximum input_ok count square n sum_count sum
