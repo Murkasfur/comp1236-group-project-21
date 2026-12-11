@@ -42,19 +42,19 @@ while true; do
             H|h)
             #1
                 echo "You selected: Task 1 - Hexagonal Numbers"
-                bash "./task 1.sh"
+                bash "./task_1.sh"
                 break
                 ;;
             S|s)
             #2
                 echo "You selected: Task 2 - Square Numbers"
-                bash "./task 2.sh"
+                bash "./task2.sh"
                 break
                 ;;
             Q|q)
             #3
                 echo "You selected: Task 3 - Quadratic Sequences"
-                bash "./task 3.sh"
+                bash "./task_3.sh"
                 break
                 ;;
             *)
